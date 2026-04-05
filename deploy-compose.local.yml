@@ -1,0 +1,9 @@
+# Windows local deploy override:
+# use a named volume for MongoDB to avoid bind mount permission issues.
+services:
+  mongodb:
+    volumes:
+      - mongo_data_librechat:/data/db
+
+volumes:
+  mongo_data_librechat:
